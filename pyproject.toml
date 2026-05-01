@@ -1,0 +1,17 @@
+[project]
+name = "author-platform"
+version = "0.1.0"
+description = "Scalable Author Platform with automated CI/CD, Multi-Region High Availability, and integrated AI-driven content verification and reader assistance."
+authors = [
+    {name = "Irina Calvo",email = "anairinac@gmail.com"}
+]
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = "^3.12"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
